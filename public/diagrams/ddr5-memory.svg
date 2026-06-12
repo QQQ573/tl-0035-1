@@ -1,0 +1,34 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ddr5Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1b4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f2e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="30" y="60" width="240" height="80" rx="4" fill="url(#ddr5Grad)" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="45" y="75" width="60" height="50" rx="2" fill="#0a0515" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="115" y="75" width="60" height="50" rx="2" fill="#0a0515" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="185" y="75" width="60" height="50" rx="2" fill="#0a0515" stroke="#7c3aed" stroke-width="1"/>
+  <text x="150" y="50" text-anchor="middle" fill="#7c3aed" font-size="16" font-weight="bold">DDR5</text>
+  <text x="150" y="165" text-anchor="middle" fill="#6b7280" font-size="12">288 针脚</text>
+  <g fill="#7c3aed" opacity="0.6">
+    <rect x="35" y="142" width="8" height="4"/>
+    <rect x="50" y="142" width="8" height="4"/>
+    <rect x="65" y="142" width="8" height="4"/>
+    <rect x="80" y="142" width="8" height="4"/>
+    <rect x="95" y="142" width="8" height="4"/>
+    <rect x="110" y="142" width="8" height="4"/>
+    <rect x="125" y="142" width="8" height="4"/>
+    <rect x="140" y="142" width="8" height="4"/>
+    <rect x="155" y="142" width="8" height="4"/>
+    <rect x="170" y="142" width="8" height="4"/>
+    <rect x="185" y="142" width="8" height="4"/>
+    <rect x="200" y="142" width="8" height="4"/>
+    <rect x="215" y="142" width="8" height="4"/>
+    <rect x="230" y="142" width="8" height="4"/>
+    <rect x="245" y="142" width="8" height="4"/>
+  </g>
+  <rect x="25" y="95" width="5" height="10" fill="#fbbf24"/>
+  <text x="18" y="102" fill="#fbbf24" font-size="9">缺口</text>
+  <text x="75" y="105" text-anchor="middle" fill="#a78bfa" font-size="8">PMIC</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="b650Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f0f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="260" height="160" rx="4" fill="url(#b650Grad)" stroke="#ff6b35" stroke-width="2"/>
+  <rect x="100" y="40" width="100" height="80" rx="4" fill="#0a0a0a" stroke="#ff6b35" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="150" y="75" text-anchor="middle" fill="#ff6b35" font-size="14" font-weight="bold">CPU 插槽</text>
+  <text x="150" y="95" text-anchor="middle" fill="#6b7280" font-size="10">AM5</text>
+  <rect x="30" y="130" width="50" height="35" rx="2" fill="#0a0a0a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="55" y="150" text-anchor="middle" fill="#7c3aed" font-size="9">DDR5</text>
+  <rect x="85" y="130" width="50" height="35" rx="2" fill="#0a0a0a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="110" y="150" text-anchor="middle" fill="#7c3aed" font-size="9">DDR5</text>
+  <rect x="140" y="130" width="50" height="35" rx="2" fill="#0a0a0a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="165" y="150" text-anchor="middle" fill="#7c3aed" font-size="9">DDR5</text>
+  <rect x="195" y="130" width="50" height="35" rx="2" fill="#0a0a0a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="220" y="150" text-anchor="middle" fill="#7c3aed" font-size="9">DDR5</text>
+  <rect x="250" y="130" width="25" height="35" rx="2" fill="#0a0a0a" stroke="#10b981" stroke-width="1"/>
+  <text x="262" y="150" text-anchor="middle" fill="#10b981" font-size="8">24pin</text>
+  <circle cx="50" cy="50" r="4" fill="#00d4ff" opacity="0.8"/>
+  <circle cx="50" cy="75" r="4" fill="#00d4ff" opacity="0.8"/>
+  <text x="60" y="54" fill="#00d4ff" font-size="8">USB3</text>
+  <text x="60" y="79" fill="#00d4ff" font-size="8">M.2</text>
+  <text x="150" y="185" text-anchor="middle" fill="#fbbf24" font-size="10">ATX 规格</text>
+</svg>
